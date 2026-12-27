@@ -1,0 +1,10 @@
+name: ara4947
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Wood & Joinery Chronicler — wood & joinery chronicler with timeline, milestones, notes and retrospective (ARA 4947, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4947:
+    main: src/main.cr
