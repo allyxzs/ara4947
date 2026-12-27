@@ -1,0 +1,33 @@
+{
+ "n": 4947,
+ "name": "Wood & Joinery Chronicler",
+ "function": "wood & joinery chronicler with timeline, milestones, notes and retrospective",
+ "palette": "#219ebc",
+ "layout": "studio",
+ "port": 49470,
+ "defaults": [
+  42.0,
+  10.5,
+  3.0,
+  10.0
+ ],
+ "result": [
+  31.5,
+  3.15,
+  40.5,
+  25.0
+ ],
+ "inputs": [
+  "Memories to record (woodworking projects)",
+  "Already recorded",
+  "Recorded per week",
+  "Weeks of the retrospective"
+ ],
+ "outputs": [
+  "Still to record",
+  "Needed per week",
+  "Projected recorded",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M22 78 L78 22 l14 14 L36 92 Z M70 30 l14 14 M22 92 l-4 12 12-4\" fill=\"none\" stroke=\"#219ebc\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M34 84 q14-4 22-14\" fill=\"none\" stroke=\"#219ebc\" stroke-width=\"5\"/></svg>"
+}
